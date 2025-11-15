@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>loader</title>
+	<style>
+		body{
+			background-color:lightpink ;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			padding-top: 200px;
+		}
+		.loader{
+			width:30vmin;
+			height: 30vmin;
+			border-radius: 100px;
+			border: 10px solid white;
+			border-left-color:purple;
+			border-right-color:purple;
+			background-size: cover;
+			animation-name: myanimation;
+			animation-duration: 4s;
+			animation-direction: alternate;
+			animation-iteration-count: infinite;
+		}
+		        @keyframes myanimation{
+            0%{
+                transform: rotate(0deg); 
+            }
+            100% {
+                transform: rotate(365deg);
+            }
+        }
+   	</style>
+</head>
+<body>
+	<div class="loader"></div>
+</body>
+</html>

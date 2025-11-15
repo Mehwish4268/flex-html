@@ -1,0 +1,209 @@
+body {
+    background-color:rgb(211, 209, 209);
+    color: #333;
+}
+.navbar{
+    display: flex;
+    padding: 15px;
+    gap: 70px;
+}
+.logo{
+    width: 45px;
+	height: 45px;
+}
+.nav{
+    display: flex;
+    border-radius: 10px;
+}
+.hero{
+    padding-left: 13px;
+}
+.search-bar{
+    padding-left:15px;
+}
+.button{
+    border-radius: 10px;
+}
+.images-1{
+    background-color: rgb(143, 140, 140)
+}
+.images-2{
+    display: flex;
+    padding: 10px;
+    margin-top: 20px;
+    background-color:rgb(175, 174, 174);
+    gap:100px;
+}
+.para {
+display: flex;
+gap: 300px;
+padding-top: 50px;
+font-size: small;
+}
+.para-3{
+    display: flex;
+ padding-top: 80px;
+ gap:5px;
+}
+.box{
+   text-align: center;
+   border: 2px solid black;
+   width: 350px;
+   height: 350px;
+   display: flex;
+   align-items: center;
+   position: relative;
+   justify-content: center;
+   padding-left: 10px 10px;
+   margin-top:10px;
+}
+.lor{
+    text-align: center;
+    border: 2px solid rgb(25, 25, 53);
+    width: 300px;
+    height: 150px;
+    justify-items: center;
+    display: flex;
+    background-color:rgb(25, 25, 53);
+    color:whitesmoke;
+    padding: 30px;
+    position: absolute;
+    bottom: -40px;
+}
+.text{
+    display: flex;
+    padding-left: 300px;
+}
+.container{
+display: flex;
+/*flex-wrap: wrap;*/
+align-content: space-evenly;
+height: 300px;
+width:200px;
+gap: 50px;
+padding: 10px 10px;
+ }
+.container div{
+  background-color:rgb(219, 218, 218);
+ color: black;
+ margin: 5px;
+ padding: 20px;
+font-family: Arial, Helvetica, sans-serif;
+
+ }
+.text-2{
+    gap: 10px;
+} 
+.gray{ 
+border: #333;
+background-color: rgb(208, 203, 203);
+padding-top: 60px;
+}
+.gray div{
+    bottom: -20px;
+    padding: 10px 5px;
+    gap: 30px;
+}
+.car{
+    background-color: gray;
+    color: white;
+    border-radius: 30px;
+}
+.card1{
+    border: 1px solid gray;
+    padding: 10px;
+    width: 250px;
+}
+.card1-but{
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    background-color: gray;
+}
+.card2{
+    border: 1px solid gray;
+    padding: 10px;
+    width: 250px;
+    box-shadow: 0px 10px 10px 0px;
+}
+.card2-but{
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    background-color: gray;
+}
+.card3{
+    border: 1px solid gray;
+    padding: 10px;
+    width: 250px;
+}
+.card3-but{
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    background-color: gray;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.text-4{
+    padding-left: 30px;
+}
+.change{
+    justify-content: center;
+    gap: 100px;
+    padding-left: 200px;
+    display: flex;
+}
+
+.plan{
+display: flex;
+gap: 10px;
+}
+.circal{
+    border-radius: 30px;
+    background-color: gray;
+}
+.circal-2{
+    border-radius: 30px;
+    background-color: gray;
+}
+.right{
+    background-color:black;
+    color: white;
+    border-radius: 20px;
+    display: flex;
+    margin-left: 900px;
+    padding:10px;
+    padding: 10px 70px;
+}
+.footer{
+    padding-left: 20px;
+    display: flex;
+    gap: 100px;
+}
+.footer div{
+    justify-content: space-evenly;
+}
+.footer-2{
+    padding-left: 20px;
+    display: flex;
+    gap: 100px;
+}
+.copyright{
+    display: flex;
+}
+.circal-3{
+    border-radius: 30px;
+    background-color: antiquewhite;
+    padding: 10px;
+    padding-left:50px 80px;
+    justify-content: flex-start;
+}
+.facebook{
+    border-radius: 10px;
+    background-color: #333;
+}
+
